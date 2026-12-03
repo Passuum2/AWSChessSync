@@ -107,3 +107,7 @@ The championship database is built from CSV files and Python scripts:
 
 ## Status
 ChessSync is currently down; available upon request
+
+## License
+
+MIT License. See `LICENSE`.
